@@ -1,6 +1,8 @@
 # Chatbot Project
 This is a simple chatbot project template with a frontend and backend.
 
+![Chatbot demo](assets/readme-image.svg)
+
 # Setup
 
 ### For Linux/macOS users:
@@ -32,3 +34,10 @@ In side `chatbot-frontend` folder, run:
 In side `chatbot-backend` folder, run:
 
 `uvicorn main:app --reload`
+
+## UI
+Chatbot UI:
+![chatui](/assets/Main.png)
+
+Help page makes a call to JSONPlaceholder and shows the content:
+![help](/assets/Help.png)
